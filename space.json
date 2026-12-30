@@ -1,0 +1,8 @@
+{
+  "description": "繁體中文手機直向裸K交易練習遊戲，顯示K線圖、成交量與下一根操作。",
+  "entry": "client/dist/index.html",
+  "name": "裸K交易練習遊戲",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "luo-kjiao-yi-lian-xi-you-xi"
+}
